@@ -3,3 +3,5 @@ config/development/
 config/test/
 
 
+config.bat
+node_modules
